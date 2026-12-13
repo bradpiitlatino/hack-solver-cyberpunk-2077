@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hack Solver 2077</string>
+    <string name="scanner_hint">Enquadre a matriz e as sequências — o timer no jogo só começa após o 1º clique!</string>
+    <string name="scan_button">ESCANEAR</string>
+    <string name="gallery_button">Galeria</string>
+    <string name="demo_button">Demo / Manual</string>
+    <string name="analyzing_matrix">ANALISANDO MATRIZ…</string>
+    <string name="camera_permission_msg">Permita o acesso à câmera para escanear o minigame na tela, ou use Galeria / Manual abaixo.</string>
+    <string name="grant_camera">ATIVAR CÂMERA</string>
+    <string name="solution_title">SOLUÇÃO</string>
+    <string name="view_photo">VER FOTO</string>
+    <string name="new_photo">NOVA FOTO</string>
+    <string name="add_daemon">+ Adicionar Daemon</string>
+    <string name="prev_step">Anterior</string>
+    <string name="next_step">Próximo</string>
+    <string name="all_steps">Ver Todos</string>
+</resources>

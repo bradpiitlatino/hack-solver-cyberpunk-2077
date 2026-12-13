@@ -1,0 +1,13 @@
+*.iml
+.gradle/
+.kotlin/
+local.properties
+build/
+.DS_Store
+keystore.properties
+release/
+*.jks
+*.keystore
+release-package/*.aab
+release-package/*.apk
+src/androidTest/assets/
